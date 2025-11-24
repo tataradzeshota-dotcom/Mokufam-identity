@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MokuFam Identity",
+  "description": "An AI-powered family verification system. Enroll members and instantly verify if a visitor belongs to the MokuFam using facial analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
